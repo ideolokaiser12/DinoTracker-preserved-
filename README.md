@@ -1,24 +1,23 @@
-# DinoTracker-preservado-
-Una copia de los antiguos archivos 
-lista Para ser ejecutada.
-
+# DinoTracker-preserved-
+A copy of the original files.
+Ready to be run.
 
 COPYRIGHT DISCLAIMER
 
-Este repositorio es un proyecto estrictamente sin fines de lucro creado únicamente con fines educativos, de archivo y de preservación digital de una experiencia web promocional descontinuada (Jurassic World Dominion: Dino Tracker).
-• Propiedad intelectual: Todo el código fuente original, modelos 3D, logotipos, imágenes, videos, audios y marcas registradas pertenecen exclusivamente a Universal City Studios LLC, Amblin Entertainment, Inc. y sus respectivos titulares de derechos.
-• Sin afiliación ni lucro: El autor de este repositorio no reclama ninguna propiedad sobre el material aquí alojado, no mantiene afiliación alguna con Universal Pictures ni obtiene ningún beneficio económico, comercial o publicitario por su distribución.
-• Retiro inmediato (DMCA): Este archivo se comparte de buena fe para preservar la historia digital para la comunidad de fans. Si los titulares de los derechos de autor desean que este contenido sea retirado, por favor contáctenme y el repositorio será eliminado de inmediato.
+This repository is a strictly non-profit project created solely for educational, archival, and digital preservation purposes, focusing on a discontinued promotional web experience (*Jurassic World Dominion: Dino Tracker*).
+• Intellectual Property: All original source code, 3D models, logos, images, videos, audio, and trademarks are the exclusive property of Universal City Studios LLC, Amblin Entertainment, Inc., and their respective rights holders.
+• No Affiliation or Profit: The author of this repository claims no ownership of the material hosted here, maintains no affiliation with Universal Pictures, and derives no economic, commercial, or promotional benefit from its distribution.
+• Immediate Removal (DMCA): This archive is shared in good faith to preserve digital history for the fan community. If the copyright holders wish for this content to be removed, please contact me, and the repository will be taken down immediately.
 
-Qué es
+What it is
 
-DinoTracker fue una de las mejores páginas promocionales de Jurassic World, pero lamentablemente fue retirada de internet. Hoy en día, la única forma de visitarla es a través de Wayback Machine; sin embargo, esa versión depende de servidores externos y puede dejar de funcionar en cualquier momento.
-Por eso, estoy orgulloso de compartir que, utilizando herramientas como Termux, logré extraer los archivos base de las capturas de Wayback Machine (snapshot del 31 de diciembre de 2024). Aunque la extracción inicial contenía la estructura principal, faltaban varios videos y fotografías, por lo que los busqué y recopilé manualmente por internet hasta restaurar la copia más completa y limpia posible.
-Para usarlo, incluso sin conexión; descarga el archivo .zip desde la sección Releases (Lanzamientos) a la derecha y sigue estos pasos:
-1. Descomprime el archivo .zip en una carpeta de tu dispositivo o computadora.
-2. Abre una terminal o consola (como Termux en Android, o la terminal de Windows/Mac/Linux) y ubícate dentro de esa carpeta.
-3. Inicia un servidor local (por ejemplo, con Python: python -m http.server 8000 o con PHP/Node).
-4. Abre tu navegador web, ingresa la dirección local (http://localhost:8000) y disfruta de la experiencia.
+*DinoTracker* was one of the best promotional websites for *Jurassic World*, but it was unfortunately taken offline. Currently, the only way to visit it is via the Wayback Machine; however, that version relies on external servers and could stop working at any time.
+For this reason, I am proud to share that, using tools like Termux, I managed to extract the core files from Wayback Machine captures (snapshot from December 31, 2024). Although the initial extraction contained the main structure, several videos and images were missing; I manually searched for and collected these from across the internet to restore the most complete and clean copy possible.
+To use it—even while offline—download the .zip file from the "Releases" section on the right and follow these steps:
+1. Unzip the .zip file into a folder on your device or computer.
+2. Open a terminal or console (such as Termux on Android, or the terminal on Windows/Mac/Linux) and navigate to that folder.
+3. Start a local server (for example, using Python: `python -m http.server 8000`, or via PHP/Node).
+4. Open your web browser, enter the local address (`http://localhost:8000`), and enjoy the experience.
 
-Este repositorio es un proyecto estrictamente sin fines de lucro creado únicamente con fines educativos, de archivo y de preservación digital de una experiencia web promocional descontinuada (Jurassic World Dominion: Dino Tracker).
-• 
+This repository is a strictly non-profit project created solely for educational, archival, and digital preservation purposes, focusing on a discontinued promotional web experience (*Jurassic World Dominion: Dino Tracker*).
+•
